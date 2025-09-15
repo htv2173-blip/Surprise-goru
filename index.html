@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You 💖</title>
+  <style>
+    body {
+      text-align: center;
+      background-color: #fff8f0;
+      font-family: Arial, sans-serif;
+    }
+    img {
+      max-width: 90%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background-color: #ff4d6d;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #e63950;
+    }
+  </style>
+</head>
+<body>
+  <h2>💖 A little surprise for you 💖</h2>
+  <img id="gallery" src="1.jpg" alt="Cute Pic">
+  <br>
+  <button onclick="nextImage()">Next ➡️</button>
+
+  <script>
+    const images = ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg'];
+    let index = 0;
+    function nextImage() {
+      index = (index + 1) % images.length;
+      document.getElementById("gallery").src = images[index];
+    }
+  </script>
+</body>
+</html>
